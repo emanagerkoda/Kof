@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0f">
+<meta name="description" content="KØF Esports — Fortnite, VALORANT and Rainbow Six Siege. Join the squad.">
+<title>KØF ESPORTS — Make Your Mark</title>
+<style>
+:root{--bg:#090a0f;--panel:#121520;--panel2:#191e2b;--line:#2a3040;--white:#f4f6fb;--muted:#a3aabd;--red:#ff3158;--mint:#75f2df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+header{height:76px;position:sticky;top:0;z-index:20;background:#090a0fee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;height:100%;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:1000;letter-spacing:2px}.logo-mark{width:42px;height:42px;display:grid;place-items:center;background:var(--red);color:#090a0f;font-size:18px;font-weight:1000;clip-path:polygon(0 0,100% 0,100% 75%,75% 100%,0 100%)}
+.links{display:flex;gap:28px;font-size:12px;text-transform:uppercase;letter-spacing:1.4px;font-weight:900;color:#c5cada}.links a:hover{color:var(--mint)}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px;border-radius:5px}
+.hero{min-height:650px;position:relative;overflow:hidden;display:flex;align-items:center;background:radial-gradient(ellipse at 78% 40%,#69172d 0,transparent 34%),radial-gradient(ellipse at 14% 85%,#123e3b 0,transparent 32%),linear-gradient(120deg,#0b0e16,#090a0f 65%,#170c14)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(125deg,transparent 0 90px,#ffffff07 91px 93px,transparent 94px 180px)}
+.wrap{max-width:1160px;width:100%;margin:auto;padding:80px 24px;position:relative;z-index:1}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:900;color:var(--mint)}
+h1{font-size:clamp(70px,13vw,150px);line-height:.84;letter-spacing:-.085em;margin:24px 0;font-weight:1000}h1 span{color:var(--red);text-shadow:0 0 50px #ff315833}
+.hero p{max-width:520px;color:#c1c7d4;font-size:18px;margin:0 0 30px}.buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 22px;background:var(--red);border:1px solid var(--red);border-radius:3px;color:#090a0f;font-weight:1000;text-transform:uppercase;font-size:12px;letter-spacing:1.4px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #ff315833}.btn.alt{background:transparent;color:white;border-color:#697083}.btn.alt:hover{color:var(--mint);border-color:var(--mint);box-shadow:none}
+.hero-stamp{position:absolute;right:7%;bottom:90px;z-index:1;border:1px solid #ffffff35;padding:14px 20px;transform:rotate(-7deg);font-weight:1000;letter-spacing:3px;color:#ffffffb0;font-size:12px}
+section{scroll-margin-top:76px}.section{max-width:1160px;margin:auto;padding:82px 24px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.tag{color:var(--red);font-size:11px;font-weight:1000;letter-spacing:3px;text-transform:uppercase}h2{font-size:clamp(34px,5vw,56px);line-height:1.02;letter-spacing:-2px;margin:8px 0 0}.muted{color:var(--muted)}
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.game{min-height:295px;padding:24px;display:flex;flex-direction:column;justify-content:end;position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#1c2938,#11141d 70%);transition:.25s}.game:nth-child(2){background:linear-gradient(145deg,#38202b,#12151e 72%)}.game:nth-child(3){background:linear-gradient(145deg,#26342e,#12151e 72%)}.game:hover{transform:translateY(-6px);border-color:var(--red)}.game:before{content:attr(data-num);position:absolute;right:5px;top:-22px;font-size:130px;font-weight:1000;color:#ffffff09}.game small{color:var(--mint);font-size:10px;letter-spacing:3px;font-weight:900}.game h3{font-size:30px;line-height:1.1;margin:8px 0}.game p{margin:0;color:#b0b7c7;font-size:14px}
+.about-band{background:var(--panel);border-block:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-grid p{color:#b5bdcc}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:22px;background:var(--panel2);border:1px solid var(--line)}.stat b{display:block;color:var(--mint);font-size:32px}.stat span{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);font-weight:900}
+.join-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:start}.perks{padding:0;list-style:none}.perks li{padding:11px 0;border-bottom:1px solid var(--line);color:#d5d9e3}.perks li:before{content:"✦";color:var(--red);margin-right:10px}.form-card{padding:27px;background:var(--panel);border:1px solid var(--line)}.form-card h3{margin:0;font-size:24px}.form-card>p{margin:4px 0 22px;color:var(--muted);font-size:13px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:900;color:#c8ceda}.field input,.field select,.field textarea{width:100%;background:#090b11;border:1px solid #343b4d;color:white;padding:12px;border-radius:3px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--mint)}.field textarea{min-height:85px;resize:vertical}.form-card button{width:100%;margin-top:18px}.form-note{font-size:11px;color:var(--muted);margin-top:12px}.status{display:none;margin-top:15px;padding:12px;border:1px solid #75f2df66;background:#75f2df12;color:var(--mint);font-size:13px}
+footer{border-top:1px solid var(--line);background:#07080c}.foot{max-width:1160px;margin:auto;padding:30px 24px;display:flex;justify-content:space-between;gap:20px;align-items:center;color:var(--muted);font-size:12px}.foot strong{color:white;letter-spacing:2px}
+@media(max-width:760px){.links{display:none;position:absolute;top:75px;left:0;right:0;background:#090a0f;padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.links.open{display:flex}.menu{display:block}.hero{min-height:590px}.hero-stamp{right:7%;bottom:28px}.games{grid-template-columns:1fr}.game{min-height:230px}.about-grid,.join-grid{grid-template-columns:1fr;gap:25px}.section-top{align-items:start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.wrap{padding:72px 22px}.section{padding:65px 22px}h1{letter-spacing:-.07em}}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a class="logo" href="#home"><span class="logo-mark">KØF</span><span>KØF <span style="color:var(--red)">ESPORTS</span></span></a>
+<button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+<div class="links" id="navLinks"><a href="#games">Games</a><a href="#about">About</a><a href="#recruit">Recruitment</a><a href="#recruit">Join KØF</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Independent esports team · Est. 2026</div>
+<h1>WE ARE<br><span>KØF.</span></h1>
+<p>Built to compete. Driven to improve. Ready to make our mark. Welcome to KØF Esports — where the next level starts with you.</p>
+<div class="buttons"><a class="btn" href="#recruit">Apply to join</a><a class="btn alt" href="#games">Explore our games</a></div>
+</div><div class="hero-stamp">NO LIMITS. JUST RESULTS.</div></section>
+<section id="games"><div class="section">
+<div class="section-top"><div><div class="tag">Our battlegrounds</div><h2>THREE GAMES.<br>ONE TEAM.</h2></div><p class="muted">Different arenas. Same KØF mindset.</p></div>
+<div class="games">
+<article class="game" data-num="01"><small>01 / BATTLE ROYALE</small><h3>FORTNITE</h3><p>Big plays, smart rotations, clutch finishes.</p></article>
+<article class="game" data-num="02"><small>02 / TACTICAL FPS</small><h3>VALORANT</h3><p>Precision, teamwork, and round-winning plays.</p></article>
+<article class="game" data-num="03"><small>03 / TACTICAL FPS</small><h3>RAINBOW SIX<br>SIEGE</h3><p>Strategy, coordination, and fearless execution.</p></article>
+</div></div></section>
+<section class="about-band" id="about"><div class="section about-grid">
+<div><div class="tag">The KØF standard</div><h2>MORE THAN<br>A NAME.</h2><p>KØF is a competitive gaming community for players who want to level up. We value consistency, respect, communication, and the drive to get better every time we queue.</p><p>Whether you're dropping into Fortnite, taking a site in VALORANT, or planning a Siege execute, bring your focus and bring your best.</p><a class="btn alt" href="#recruit">Become part of KØF</a></div>
+<div class="stats"><div class="stat"><b>03</b><span>Competitive titles</span></div><div class="stat"><b>1</b><span>Team mindset</span></div><div class="stat"><b>100%</b><span>Earn your spot</span></div><div class="stat"><b>∞</b><span>Room to improve</span></div></div>
+</div></section>
+<section id="recruit"><div class="section join-grid">
+<div><div class="tag">Recruitment is open</div><h2>YOUR SPOT<br>STARTS HERE.</h2><p class="muted">Think you have what it takes? Send in an application and tell us about yourself. Our team can follow up using the contact details you provide.</p>
+<ul class="perks"><li>Represent KØF in your main game</li><li>Build chemistry with competitive players</li><li>Keep improving and pushing your limits</li><li>Bring a respectful, team-first attitude</li></ul></div>
+<div class="form-card"><h3>KØF PLAYER APPLICATION</h3><p>Fill out the form to introduce yourself to the team.</p>
+<form id="applyForm"><div class="fields">
+<div class="field"><label for="player">Player / display name *</label><input id="player" name="player" required maxlength="40" placeholder="Your gamer tag"></div>
+<div class="field"><label for="age">Age *</label><input id="age" name="age" type="number" min="13" max="99" required placeholder="Your age"></div>
+<div class="field"><label for="game">Main game *</label><select id="game" name="game" required><option value="">Choose a game</option><option>Fortnite</option><option>VALORANT</option><option>Rainbow Six Siege</option></select></div>
+<div class="field"><label for="platform">Platform *</label><select id="platform" name="platform" required><option value="">Choose platform</option><option>PC</option><option>PlayStation</option><option>Xbox</option><option>Other</option></select></div>
+<div class="field"><label for="rank">Rank / skill level</label><input id="rank" name="rank" maxlength="40" placeholder="Your current rank"></div>
+<div class="field"><label for="contact">Discord username *</label><input id="contact" name="contact" required maxlength="60" placeholder="username"></div>
+<div class="field full"><label for="aboutPlayer">Why do you want to join KØF?</label><textarea id="aboutPlayer" name="aboutPlayer" maxlength="500" placeholder="Tell us a little about yourself..."></textarea></div>
+</div><button class="btn" type="submit">Submit application</button>
+<div class="status" id="status" role="status"></div>
+<div class="form-note">Demo form: submitting prepares an application message for you to copy. It does not automatically send or store applications.</div>
+</form></div></div></section>
+</main>
+<footer><div class="foot"><div><strong>KØF ESPORTS</strong><br>Make your mark.</div><div>Fortnite · VALORANT · Rainbow Six Siege</div><div>© <span id="year"></span> KØF. All rights reserved.</div></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰'});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('applyForm').addEventListener('submit',async e=>{
+ e.preventDefault();const form=e.currentTarget;const data=Object.fromEntries(new FormData(form).entries());
+ const message=['KØF PLAYER APPLICATION','',`Player: ${data.player}`,`Age: ${data.age}`,`Main game: ${data.game}`,`Platform: ${data.platform}`,`Rank: ${data.rank||'Not provided'}`,`Discord: ${data.contact}`,`About: ${data.aboutPlayer||'Not provided'}`].join('\n');
+ try{await navigator.clipboard.writeText(message);document.getElementById('status').textContent='Application details copied! Send this message to the KØF team on Discord.'}
+ catch(err){document.getElementById('status').textContent='Your application is ready. Copy the details below and send them to the KØF team.';const pre=document.createElement('pre');pre.style.whiteSpace='pre-wrap';pre.textContent=message;document.getElementById('status').appendChild(pre)}
+ document.getElementById('status').style.display='block';
+});
+</script>
+</body></html>
